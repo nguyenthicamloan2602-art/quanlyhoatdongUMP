@@ -208,14 +208,6 @@ var ACTIVE_EVENT = 'noel';
       document.body.appendChild(reindeer);
     }
 
-    const brandBox = document.querySelector('.brand-top-section');
-    if (brandBox && cfg.badgeText) {
-      const badge = document.createElement('div');
-      badge.className = 'global-event-badge';
-      badge.textContent = cfg.badgeText;
-      brandBox.appendChild(badge);
-    }
-
     let items = [];
     function resize() {
       canvas.width = window.innerWidth;
